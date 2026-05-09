@@ -1,0 +1,15 @@
+
+1.启动xhs签名服务（后台运行）
+
+Windows PowerShell
+Start-Process node -ArgumentList "signatureServer.js" -WorkingDirectory "C:\Users\orzxlee\PyCharmMiscProject\xiaohongshu"
+
+
+
+Linux/Mac
+nohup node signatureServer.js > signature.log 2>&1 &
+
+
+2.运行主程序
+python3 xhs.py
+

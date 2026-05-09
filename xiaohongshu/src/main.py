@@ -2,13 +2,13 @@
 import sys
 from pathlib import Path
 
-from xiaohongshu.src.services import SFTPUploaderService
-
 # 把「包含 xiaohongshu 包的那一层目录」加入 Python 路径（须用 resolve，否则在 Linux 下
 # 直接 `python3 xhs.py` 时 __file__ 可能为相对路径，parent.parent 会错）
 _ROOT = Path(__file__).resolve().parent.parent
 if str(_ROOT) not in sys.path:
     sys.path.insert(0, str(_ROOT))
+
+from xiaohongshu.src.services import SFTPUploaderService
 
 import datetime
 import json
